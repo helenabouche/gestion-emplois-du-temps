@@ -43,12 +43,27 @@ ALLOWED_HOSTS = [
 # Application definition
 
 INSTALLED_APPS = [
+    # Applications natives Django
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    # Applications tierces
+    'rest_framework',
+
+    # Applications métier du projet
+    'apps.comptes',
+    'apps.structure_academique',
+    'apps.enseignements',
+    'apps.salles',
+    'apps.planification',
+    'apps.generation',
+    'apps.exportation',
+    'apps.notifications',
+    'apps.historique',
 ]
 
 MIDDLEWARE = [
