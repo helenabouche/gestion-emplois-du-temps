@@ -1,5 +1,4 @@
 from django.db import models
-from django.core.exceptions import ValidationError
 
 
 class AnneeAcademique(models.Model):
@@ -91,8 +90,8 @@ class Niveau(models.Model):
     class Meta:
         db_table = "niveau"
         ordering = ["cycle", "ordre"]
-verbose_name = "Niveau"
-verbose_name_plural = "Niveaux"
+        verbose_name = "Niveau"
+        verbose_name_plural = "Niveaux"
         constraints = [
             models.UniqueConstraint(
                 fields=["cycle", "ordre"],
