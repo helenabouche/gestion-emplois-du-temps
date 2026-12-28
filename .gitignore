@@ -1,19 +1,33 @@
-﻿# Environnement virtuel
+﻿# Environnements virtuels
 .venv/
 venv/
+env/
 
 # Fichiers Python temporaires
 __pycache__/
 *.py[cod]
 *.log
 
-# Variables et secrets
+# Variables d'environnement et secrets
 .env
 .env.*
+!.env.example
 
-# Configuration locale
+# Configuration locale des editeurs
 .vscode/
 .idea/
 
-# Bases de données locales
+# Bases de donnees locales
 *.sqlite3
+*.sqlite3-journal
+
+# Fichiers de tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
